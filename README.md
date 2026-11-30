@@ -110,17 +110,3 @@ These are the points raised during the review exchange, each implemented in code
 
 - **IEEE Std. 1732:2017** — space-charge measurement; this method supports its field-stabilization checks.
 - **P3987** (prospective) — proposed home for this raw-signal estimate as a reference tool alongside the deconvolved signal.
-
-Suggested stabilization cadence (per G. Rizzo / P. Romano): check every hour, excluding
-the first hour, where charge dynamics are too fast.
-
-## Contributors
-
-- **P. Seri** — method.
-- **N. Hozumi** — implementation comments and limitations.
-- **G. Mazzanti** — two-stage workflow framing and formal remarks.
-
-## License
-
-To be chosen (e.g. MIT or CC-BY-4.0 for a standards-supporting reference). Add a
-`LICENSE` file before publishing.
